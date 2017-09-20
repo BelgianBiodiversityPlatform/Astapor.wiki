@@ -1,11 +1,11 @@
-Custom Django commands were created to initially populate the database with the content of the Google Sheet document managed by the Biomar team. 
+Custom Django commands were created to initially populate the database with the content of the Google Sheet document managed by the Biom@r team. 
 
 # How to use
 
 1) Export content from Google sheets: taxonomy (_ScientificNames_ sheet) and specimens (_Specimens_ sheet) in CSV.
-2) Load taxonomy: `$ python manage.py import_taxonomy taxonomy.csv`
-3) Load specimens and reconcile them with the taxonomy: `$ python manage.py import_specimens specimens.py`
-4) You also need to interpret dates/date ranges= `python manage.py interpret_capture_dates`
+2) $ python manage.py full_import specimens.csv taxonomy.csv
+
+(Alternatively, you can manually call the different scripts: `import_specimens`, `import_taxonomy`, `reconcile_taxonomy`, ... that are called in `full_import.py`)
 
 ## General remarks about CSV exports
 
